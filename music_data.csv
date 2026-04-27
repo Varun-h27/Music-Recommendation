@@ -1,0 +1,69 @@
+user_id,song_name,artist,genre,rating
+U1,Shape of You,Ed Sheeran,Pop,5
+U1,Believer,Imagine Dragons,Rock,3
+U1,Kesariya,Arijit Singh,Romantic,4
+U2,Shape of You,Ed Sheeran,Pop,2
+U2,Believer,Imagine Dragons,Rock,5
+U2,Blinding Lights,The Weeknd,Pop,4
+U3,Kesariya,Arijit Singh,Romantic,5
+U3,Tum Hi Ho,Arijit Singh,Romantic,4
+U3,Closer,Chainsmokers,EDM,3
+U4,Blinding Lights,The Weeknd,Pop,5
+U4,Closer,Chainsmokers,EDM,4
+U5,Tum Hi Ho,Arijit Singh,Romantic,5
+U5,Believer,Imagine Dragons,Rock,4
+
+U6,Levitating,Dua Lipa,Pop,5
+U6,Senorita,Shawn Mendes,Romantic,4
+U7,Perfect,Ed Sheeran,Romantic,5
+U7,Faded,Alan Walker,EDM,4
+U8,Thunder,Imagine Dragons,Rock,5
+U8,Closer,Chainsmokers,EDM,4
+U9,Attention,Charlie Puth,Pop,4
+U9,Tum Hi Ho,Arijit Singh,Romantic,5
+U10,Blinding Lights,The Weeknd,Pop,5
+U10,Levitating,Dua Lipa,Pop,4
+
+U11,Shape of You,Ed Sheeran,Pop,4
+U11,Faded,Alan Walker,EDM,5
+U12,Senorita,Shawn Mendes,Romantic,5
+U12,Perfect,Ed Sheeran,Romantic,4
+U13,Thunder,Imagine Dragons,Rock,4
+U13,Attention,Charlie Puth,Pop,5
+U14,Closer,Chainsmokers,EDM,5
+U14,Believer,Imagine Dragons,Rock,4
+U15,Tum Hi Ho,Arijit Singh,Romantic,5
+U15,Kesariya,Arijit Singh,Romantic,4
+
+U16,Levitating,Dua Lipa,Pop,5
+U16,Blinding Lights,The Weeknd,Pop,4
+U17,Faded,Alan Walker,EDM,5
+U17,Closer,Chainsmokers,EDM,4
+U18,Perfect,Ed Sheeran,Romantic,5
+U18,Senorita,Shawn Mendes,Romantic,4
+U19,Thunder,Imagine Dragons,Rock,5
+U19,Believer,Imagine Dragons,Rock,4
+U20,Attention,Charlie Puth,Pop,5
+U20,Shape of You,Ed Sheeran,Pop,4
+
+U21,Kesariya,Arijit Singh,Romantic,5
+U21,Tum Hi Ho,Arijit Singh,Romantic,4
+U22,Closer,Chainsmokers,EDM,5
+U22,Faded,Alan Walker,EDM,4
+U23,Levitating,Dua Lipa,Pop,5
+U23,Blinding Lights,The Weeknd,Pop,4
+U24,Perfect,Ed Sheeran,Romantic,5
+U24,Senorita,Shawn Mendes,Romantic,4
+U25,Thunder,Imagine Dragons,Rock,5
+U25,Believer,Imagine Dragons,Rock,4
+
+U26,Attention,Charlie Puth,Pop,5
+U26,Shape of You,Ed Sheeran,Pop,4
+U27,Tum Hi Ho,Arijit Singh,Romantic,5
+U27,Kesariya,Arijit Singh,Romantic,4
+U28,Closer,Chainsmokers,EDM,5
+U28,Faded,Alan Walker,EDM,4
+U29,Levitating,Dua Lipa,Pop,5
+U29,Blinding Lights,The Weeknd,Pop,4
+U30,Perfect,Ed Sheeran,Romantic,5
+U30,Senorita,Shawn Mendes,Romantic,4
